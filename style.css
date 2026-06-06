@@ -1,0 +1,334 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.home-bg {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    animation: changeBg 12s infinite;
+}
+
+@keyframes changeBg {
+    0% { background-image: url('img/img1.webp'); }
+    33% { background-image: url('img/img2.jpg'); }
+    66% { background-image: url('img/img3.jpg'); }
+    100% { background-image: url('img/img1.webp'); }
+}
+
+@keyframes zoomBg {
+    from { transform: scale(1); }
+    to { transform: scale(1.08); }
+}
+
+.overlay {
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 30px 0;
+}
+
+/* Center content */
+.container {
+    text-align: center;
+}
+
+.welcome-box {
+    color: white !important;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 35px 50px;
+    border-radius: 20px;
+    text-align: center;
+    width: fit-content;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    backdrop-filter: blur(6px);
+}
+
+.main-title {
+    color: white;
+    font-size: 56px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #f1f1f1;
+    font-size: 24px;
+    margin: 0;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.6);
+}
+
+.top-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 10px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Heading style */
+h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Buttons same line */
+.top-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    display: block;
+    margin: 10px auto;
+    width: 200px;
+}
+
+
+.btn:hover {
+    background: #009acd;
+}
+
+
+/* Table container */
+.table-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+/* TABLE FIX */
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.9);  /* LIGHT BACKGROUND */
+    color: black; /* TEXT VISIBLE */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header */
+th {
+    background: #007bff;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+}
+
+/* Rows */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Alternate row color */
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* Hover effect (nice, not required to fix visibility) */
+tr:hover {
+    background: #dbeafe;
+    transition: 0.3s;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* MULTIPLE BACKGROUND IMAGES */
+.admin-bg {
+    min-height: 100vh;
+    animation: bgChange 12s infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+@keyframes bgChange {
+    0% {
+        background-image: url('img/img1.webp');
+    }
+    33% {
+        background-image: url('img/img2.jpg');
+    }
+    66% {
+        background-image: url('img/img3.jpg');
+    }
+    100% {
+        background-image: url('img/img1.webp');
+    }
+}
+
+.top-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.btn:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+
+.status-btn {
+    display: block;
+    margin: 5px 0;
+    padding: 6px 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.pending-btn {
+    background: orange;
+}
+
+.progress-btn {
+    background: #007bff;
+}
+
+.resolved-btn {
+    background: green;
+}
+
+
+.table-box {
+    width: 95%;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 20px;
+    border-radius: 16px;
+    overflow-x: auto;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: black;
+}
+
+th {
+    background: #007bff;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+tr:nth-child(even) {
+    background: #f3f6fb;
+}
+
+tr:hover {
+    background: #eaf3ff;
+    transition: 0.3s;
+}
+
+.status-btn {
+    display: block;
+    margin: 6px auto;
+    padding: 8px 10px;
+    width: 110px;
+    text-decoration: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.pending-btn {
+    background: orange;
+}
+
+.progress-btn {
+    background: #007bff;
+}
+
+.resolved-btn {
+    background: green;
+}
+
+.delete-btn {
+    background: red;
+}
+
+.form-bg {
+    min-height: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: changeFormBg 12s steps(1) infinite;
+}
+
+@keyframes changeFormBg {
+    0%, 32% {
+        background-image: url('img/img2.jpg');
+    }
+    33%, 65% {
+        background-image: url('img/img3.jpg');
+    }
+    66%, 99% {
+        background-image: url('img/img1.webp');
+    }
+    100% {
+        background-image: url('img/img2.jpg');
+    }
+}
+
+.welcome-box h1 {
+    color: white !important;
+}
+
+.welcome-box p {
+    color: #f1f1f1 !important;
+}
+
